@@ -12,7 +12,7 @@
     <dependency>
       <groupId>org.json</groupId>
       <artifactId>json</artifactId>
-      <version>20210307</version> <!-- Or use the latest version -->
+      <version>20260719</version> <!-- Or use the latest version -->
     </dependency>
   </dependencies>
   <build>
